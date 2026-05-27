@@ -46,7 +46,5 @@ I focus on systems where:
 [![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 
 ### Activity Overview
-<!-- trophies earned -->
-![Trophies](https://github-profile-trophy.vercel.app/?username=Ferganvj)
 <!-- Profile visits -->
 ![](https://komarev.com/ghpvc/?username=Ferganvj)
