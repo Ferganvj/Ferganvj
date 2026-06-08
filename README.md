@@ -1,15 +1,20 @@
 <!--
 **Ferganvj/Ferganvj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.-->
-## 👋 field notes:
+## 👋 
+
+I work on systems that sit between machines and data. My focus is IoT, observability and machine learning systems that operate under real environment constraints where data is noisy, latency matters and reliability is critical. I place emphasis on production-aware data pipelines, monitoring infrastructure and operational intelligence shaped by OT/IT integration issues and observability platforms.
+
+## field notes:
 
 - 🔭 Working on IoT systems
 - 🌱 Learning production-grade ML systems and distributed data pipelines
-- 💬 Ask me about IoT architectures, monitoring systems and data pipelines
+- 💬 Ask me about IoT architectures, EDGE gateways, monitoring systems and data pipelines
 - ⚙️ Obsessed with observability — if it can’t be measured, it doesn’t exist
 - ⚡ Focused on bridging OT/IT systems with data-driven intelligence
-- 📫 Contact: [ferganvanj@gmail.com]
-
-I work on systems that sit between machines and data. My focus is IoT, observability and machine learning systems that operate under real environment constraints where data is noisy, latency matters and reliability is critical. I place emphasis on production-aware data pipelines, monitoring infrastructure and operational intelligence shaped by OT/IT integration issues and observability platforms.
+- 📫 Contacts:
+  
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ferganvanj@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ferganvj)
 
 ---------------------------------------------------------------------------------------------------------
 
